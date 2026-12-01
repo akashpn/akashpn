@@ -1,9 +1,13 @@
 # If you're here, something worked. Hi. I'm Akash.
 
 I build backend systems that hold up under real traffic, and a growing pile of AI projects. The first draft is usually a mess. The rewrite is where it gets good.
+
 Ideas that sound like they won't work are my favorite kind. Sometimes they do.
+
 Still learning, still breaking things, still googling stuff I've definitely googled before.
-Away from code, it's cars. The sound of a good engine, the feel of something built with intention.
+
+Away from code, it's cars. The sound of a good engine, the feel of something built properly.
+
 
 
 # My ever-expanding tech stack!
